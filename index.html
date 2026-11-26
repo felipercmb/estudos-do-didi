@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f2">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Estudos do Didi. Leis do SUS, farmácia hospitalar e a trilha de casos e minigames Plantão Ipê para a residência do HC-UFG.">
+  <meta property="og:title" content="Estudos do Didi">
+  <meta property="og:description" content="Estude Saúde Pública para a residência do HC-UFG em sessões curtas, com áudio e flashcards.">
+  <title>Estudos do Didi | Residência em Farmácia do HC-UFG</title>
+  <link rel="icon" type="image/png" href="./plantao/arte/ipe.png">
+  <link rel="stylesheet" href="./estilo.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o estudo</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inicio">
+        <span class="brand-mark" aria-hidden="true">D</span>
+        <span>Estudos do Didi</span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação do estudo">
+        <a href="#inicio" data-nav="inicio" aria-current="page">Início</a>
+        <a href="#aprender" data-nav="aprender">Lições</a>
+        <a href="#leis" data-nav="leis">Leis</a>
+        <a href="#treino" data-nav="treino">Questões</a>
+        <a href="#flashcards" data-nav="flashcards">Flashcards<span id="card-count" hidden></span></a>
+      </nav>
+      <a class="site-game-link" href="./plantao/">Plantão Ipê</a>
+    </div>
+  </header>
+  <main id="conteudo" class="wrap" tabindex="-1">
+    <noscript>Ative o JavaScript do navegador para abrir as lições e os flashcards.</noscript>
+  </main>
+  <footer class="wrap site-footer">
+    <span>Estudo para a residência em Farmácia do HC-UFG</span>
+    <a href="#fontes">Fontes do estudo</a>
+  </footer>
+  <audio id="player" preload="none" hidden></audio>
+  <div class="sr-only" id="status" aria-live="polite" role="status"></div>
+</body>
+</html>

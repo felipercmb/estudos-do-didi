@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#103d3f">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="A trilha do Johnny para a residência em Farmácia do HC-UFG. Onze plantões curtos sobre as duas provas, com casos de SUS e farmácia hospitalar, flashcards e um bairro para jogar.">
+  <meta property="og:title" content="Plantão Ipê | Estudos do Didi">
+  <meta property="og:description" content="Acerte um caso de SUS ou farmácia hospitalar e escolha como ajudar o bairro.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://felipercmb.github.io/estudos-do-didi/plantao/">
+  <meta property="og:image" content="https://felipercmb.github.io/estudos-do-didi/plantao/arte/diorama.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="1440">
+  <meta property="og:image:height" content="960">
+  <meta property="og:image:alt" content="Mapa ilustrado do Bairro do Ipê, com o hospital, a rádio e a praça.">
+  <title>Plantão Ipê · Estudos do Didi</title>
+  <link rel="icon" type="image/png" href="./arte/ipe.png">
+  <link rel="preload" href="../assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./plantao.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#principal">Pular para o conteúdo</a>
+  <header class="mast">
+    <div class="shell mast-inner">
+      <a class="brand" href="../#inicio"><span class="brand-d" aria-hidden="true">D</span>Estudos do Didi</a>
+      <nav class="section-nav" aria-label="Navegação do Plantão Ipê">
+        <a href="#bairro" data-nav="bairro">Bairro</a>
+        <a href="#trilha" data-nav="trilha">Plantões</a>
+        <a href="#cartas" data-nav="cartas">Flashcards</a>
+      </nav>
+      <a class="wallet" href="#equipe"><span class="token-icon" aria-hidden="true"></span><span id="carteira">0 jogadas</span></a>
+    </div>
+  </header>
+  <main id="principal" class="shell" tabindex="-1">
+    <noscript>Ative o JavaScript para jogar o Plantão Ipê.</noscript>
+  </main>
+  <footer class="shell colophon"><a href="../#inicio">Voltar ao Estudos do Didi</a><span id="save-note">Progresso salvo neste navegador.</span></footer>
+  <audio id="narrador" preload="none"></audio>
+  <span role="status" class="sr" id="mensagem"></span>
+</body>
+</html>
